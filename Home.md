@@ -2,7 +2,13 @@
 
 ## Reporting issues
 
-All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an issue.
+All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new).
+
+If you are raising an issue about the Control4 system you should add the "Control4" label.
+
+If you are raising an issue about the Crestron system you should add the "Crestron" label.
+
+If you are raising an issue about either of the install guides you should add the "install guide" label.
 
 ## Control4 beta software
 
