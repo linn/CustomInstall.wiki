@@ -1,4 +1,4 @@
-# Welcome to the Control4 and Crestron beta programme
+# Control4 and Crestron beta programme
 
 ## Control4 beta programme
 
@@ -7,3 +7,5 @@
 ## Crestron beta programme
 
 Coming soon...
+
+## Reporting issues
