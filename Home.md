@@ -4,11 +4,11 @@
 
 All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new).
 
-If you are raising an issue about the Control4 system you should add the "Control4" label.
+If you are raising an issue about the Control4 system you should add the [control4](https://github.com/linn/CustomInstall/labels/control4) label.
 
-If you are raising an issue about the Crestron system you should add the "Crestron" label.
+If you are raising an issue about the Crestron system you should add the [crestron](https://github.com/linn/CustomInstall/labels/crestron) label.
 
-If you are raising an issue about either of the install guides you should add the "install guide" label.
+If you are raising an issue about either of the install guides you should add the [install guide](https://github.com/linn/CustomInstall/labels/install guide) label.
 
 ## Control4 beta software
 
