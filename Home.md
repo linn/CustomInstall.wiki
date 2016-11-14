@@ -1,5 +1,9 @@
 # Control4 and Crestron beta programme
 
+## Reporting issues
+
+All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an issue.
+
 ## Control4 beta software
 
 * Simple integration and installation via a Linn provided Control4 certified module
@@ -30,5 +34,3 @@ Coming soon...
 ## Kazoo Server software
 
 [14/11/16 KazooServer v4.7.xxxx](https://github.com/linn/CustomInstall/raw/master/KazooServer/KazooServer_4.7.xxxx.zip)
-
-## Reporting issues
