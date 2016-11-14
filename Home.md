@@ -2,9 +2,7 @@
 
 ## Control4 beta programme
 
-Download the Control4 drivers here
-
-Download the Control4 install guide here
+https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v005_14178.zip
 
 ## Crestron beta programme
 
