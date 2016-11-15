@@ -1,3 +1,5 @@
+# Custom Install beta programme
+
 ## Reporting issues
 
 All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new).
