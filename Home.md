@@ -16,4 +16,4 @@ If you are raising an issue about either of the installation guides you should a
 
 #### [Getting started with Control4](wiki/Control4-beta-programme)
 
-#### [Getting started with Crestron]()
+#### [Getting started with Crestron](wiki/Crestron-beta-programme)
