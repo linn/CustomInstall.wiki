@@ -14,7 +14,11 @@ The Control4 module provides the following features,
 
 The Control4 solution requires some Control4 modules as well as an updated Kazoo Server.
 
-The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP. The Control4 modules and Kazoo Server betas can be downloaded using the links below. As raised issues are resolved additional beta links will be added.
+The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
+
+The Control4 modules and Kazoo Server betas can be downloaded using the links below.
+
+As raised issues are resolved additional beta links will be added.
 
 [14/11/16 Driver and Install Guide v005_14178](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v005_14178.zip)
 
