@@ -20,6 +20,8 @@ The Control4 modules and Kazoo Server betas can be downloaded using the links be
 
 As raised issues are resolved additional beta links will be added.
 
+## Downloads
+
 [14/11/16 Driver and Install Guide v005_14178](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v005_14178.zip)
 
 [15/11/16 Kazoo Server v4.7.xxxx](http://oss.linn.co.uk/trac/wiki/DownloadKazooServer)
