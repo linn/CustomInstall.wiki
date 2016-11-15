@@ -1,4 +1,6 @@
-# Custom Install beta programme
+Thank-you for registering for Linn's custom install beta programme.
+
+By participating in the beta programme you get to have early access to our Control4 and Crestron drivers allowing you to provide us with feedback on the installation, configuration and usage of these modules.
 
 ## Reporting issues
 
@@ -10,17 +12,6 @@ If you are raising an issue about the Crestron you should add the [crestron](htt
 
 If you are raising an issue about either of the install guides you should add the [install guide](https://github.com/linn/CustomInstall/labels/install guide) label, along with a corresponding [control4](https://github.com/linn/CustomInstall/labels/control4) or [crestron](https://github.com/linn/CustomInstall/labels/crestron) label .
 
-## Control4 beta software
-
-* Simple integration and installation via a Linn provided Control4 certified module
-* Seamless integration between Control4 and Linn (OpenHome) allowing the use of a Control4 UI, Linn Kazoo, BubbleDS, or other OpenHome control points.
-* Support for cloud and local music through Control4 virtual sources for browsing and searching Tidal, Qobuz, TuneIn, Kazoo Server and Minim Server
-* Support for AV installations, such as Kaleidescape, through volume and source switching modules
-* Support for Control4 zone grouping
-* OS 2.8 compatible
-* Installable as part of Kazoo Server on any Mac or Windows server
-
-[14/11/16 Driver and Install Guide v005_14178](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v005_14178.zip)
 
 ## Crestron beta software
 
