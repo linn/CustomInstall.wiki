@@ -2,7 +2,7 @@ Thank-you for registering for Linn's custom install beta programme.
 
 By participating in the beta programme you get early access to our Control4 and Crestron modules, allowing you to provide us with feedback on the installation, configuration and usage of these solutions.
 
-## Raising an issue
+## Raising issues
 
 All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new).
 
