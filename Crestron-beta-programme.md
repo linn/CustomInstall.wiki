@@ -15,5 +15,5 @@ The Crestron module provides the following features,
 
 ## Getting started
 
-Comming soon...
+The Crestron module is not yet available as a beta. We will get back in touch once it's ready to test.
 
