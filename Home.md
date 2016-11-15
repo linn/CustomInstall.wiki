@@ -13,3 +13,7 @@ If you are raising an issue about Control4 you should add the [control4](https:/
 If you are raising an issue about Crestron you should add the [crestron](https://github.com/linn/CustomInstall/labels/crestron) label.
 
 If you are raising an issue about either of the installation guides you should add the [install guide](https://github.com/linn/CustomInstall/labels/install guide) label, along with a corresponding [control4](https://github.com/linn/CustomInstall/labels/control4) or [crestron](https://github.com/linn/CustomInstall/labels/crestron) label.
+
+### [Getting started with Control4]()
+
+### [Getting started with Crestron]()
