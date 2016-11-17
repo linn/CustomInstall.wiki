@@ -14,6 +14,10 @@ If you are raising an issue about Crestron you should add the [crestron](https:/
 
 If you are raising an issue about either of the installation guides you should add the [install guide](https://github.com/linn/CustomInstall/labels/install guide) label, along with a corresponding [control4](https://github.com/linn/CustomInstall/labels/control4) or [crestron](https://github.com/linn/CustomInstall/labels/crestron) label.
 
+## Questions
+
+If you have any questions you should also raise an issue and add the [question](https://github.com/linn/CustomInstall/labels/question) label.
+
 #### [Getting started with Control4](wiki/Control4-beta-programme)
 
 #### [Getting started with Crestron](wiki/Crestron-beta-programme)
