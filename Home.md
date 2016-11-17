@@ -16,7 +16,7 @@ If you are raising an issue about either of the installation guides you should a
 
 ## Questions
 
-If you have any questions you should also raise an issue and add the [question](https://github.com/linn/CustomInstall/labels/question) label.
+If you have any questions about the installation, configuration and usage of the Control4 or Crestron modules you should raise an issue and add the [question](https://github.com/linn/CustomInstall/labels/question) label.
 
 #### [Getting started with Control4](wiki/Control4-beta-programme)
 
