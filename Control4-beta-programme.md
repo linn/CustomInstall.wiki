@@ -12,7 +12,7 @@ The Control4 module provides the following features,
 
 ## Getting started
 
-The Control4 solution requires some Control4 modules as well as an updated Kazoo Server (v4.7 or greater).
+The Control4 solution requires some Control4 modules as well as an updated Kazoo Server (v4.7 or later).
 
 The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
