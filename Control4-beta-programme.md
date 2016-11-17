@@ -14,7 +14,7 @@ The Control4 module provides the following features,
 
 The Control4 solution requires some Control4 modules as well as an updated Kazoo Server (v4.7 or later).
 
-The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
+The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP (to be available as beta soon).
 
 The Control4 modules and Kazoo Server betas can be downloaded using the links below.
 
