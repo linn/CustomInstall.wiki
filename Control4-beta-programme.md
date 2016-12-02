@@ -34,4 +34,4 @@ As raised issues are resolved additional beta links will be added.
 
 28/11/16 [Driver and Install Guide v008_14324](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v008_14324.zip)
 
-2/12/16 [Driver and Install Guide v009_14390](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v009_14390.zip)
+02/12/16 [Driver and Install Guide v009_14390](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v009_14390.zip)
