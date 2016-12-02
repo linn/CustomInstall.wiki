@@ -33,3 +33,5 @@ As raised issues are resolved additional beta links will be added.
 24/11/16 Kazoo Server v4.7.1103: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1103_qnap-arm-x41.qpkg)
 
 28/11/16 [Driver and Install Guide v008_14324](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v008_14324.zip)
+
+2/12/16 [Driver and Install Guide v009_14390](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v009_14390.zip)
