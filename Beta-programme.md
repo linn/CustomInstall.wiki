@@ -1,4 +1,4 @@
-Thank-you for registering for Linn's custom install beta programme.
+Thank-you for registering for Linn's custom install programme.
 
 By participating in the beta programme you get early access to our Control4 and Crestron modules, allowing you to provide us with feedback on the installation, configuration and usage of these solutions.
 
@@ -20,6 +20,6 @@ If you have any questions about the installation, configuration and usage of the
 
 ## Getting started
 
-#### [Getting started with Control4](Control4-beta-programme)
+#### [Getting started with Control4](Control4)
 
-#### [Getting started with Crestron](Crestron-beta-programme)
+#### [Getting started with Crestron](Crestron)
