@@ -1,3 +1,5 @@
+If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
+
 ## Overview
 
 The Crestron module provides the following features,
