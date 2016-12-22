@@ -1,3 +1,5 @@
+Information about how to participate in the beta programme can be found [here](wiki/Beta-programme)
+
 ## Overview
 
 The Control4 module provides the following features,
