@@ -6,7 +6,7 @@ The Control4 modules and installation guide are included as a single zipped file
 
 The Control4 modules can be downloaded using the links below.
 
-Kazoo Server can be obtained from the usual places, the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
+Kazoo Server with support for custom install systems can be obtained from the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
 
 ## Downloads
 
