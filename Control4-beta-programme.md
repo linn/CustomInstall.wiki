@@ -1,4 +1,4 @@
-Information about how to participate in the beta programme can be found [here](wiki/Beta-programme)
+Information about how to participate in the beta programme can be found [here](Beta-programme)
 
 ## Overview
 
