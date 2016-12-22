@@ -1,4 +1,4 @@
-Information about how to participate in the beta programme can be found [here](Beta-programme)
+If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
 
 ## Overview
 
