@@ -1,4 +1,6 @@
-Thank-you for registering for Linn's custom install programme. If you are interested in our custom install beta programme, please read our [beta program](Beta-programme) documentation.
+Thank-you for registering for Linn's custom install programme.
+
+If you are interested in our custom install beta programme, please read our [beta program](Beta-programme) documentation.
 
 ## Raising issues
 
