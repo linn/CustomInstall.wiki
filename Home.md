@@ -1,6 +1,6 @@
 Thank-you for registering for Linn's custom install programme.
 
-If you are interested in the beta programme, please read our [beta program](Beta-programme) documentation.
+If you want to participate in the beta programme, please read our [beta program](Beta-programme) documentation.
 
 ## Raising issues
 
