@@ -1,3 +1,7 @@
+Linn is closed over the Christmas period and will reopen on Wednesday 4th January 2017.
+
+There will only be minimal support available for the beta programme during this period.
+
 If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
 
 ## Overview
