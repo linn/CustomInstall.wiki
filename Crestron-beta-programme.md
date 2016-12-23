@@ -21,7 +21,9 @@ The Crestron solution requires some Crestron modules as well as an updated Kazoo
 
 The Crestron modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
-The Crestron modules and Kazoo Server betas can be downloaded using the links below.
+The Crestron modules can be downloaded using the links below.
+
+Kazoo Server with support for custom install systems, v4.7 or greater, can be obtained from the Linn website or by updating an existing Kazoo Server installation.
 
 As raised issues are resolved additional beta links will be added.
 
