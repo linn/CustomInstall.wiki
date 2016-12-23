@@ -20,6 +20,6 @@ If you have any questions about the installation, configuration and usage of the
 
 ## Getting started
 
-#### [Getting started with Control4](wiki/Control4-beta-programme)
+#### [Getting started with Control4](Control4-beta-programme)
 
-#### [Getting started with Crestron](wiki/Crestron-beta-programme)
+#### [Getting started with Crestron](Crestron-beta-programme)
