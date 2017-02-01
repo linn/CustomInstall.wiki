@@ -1,4 +1,6 @@
-The Control4 beta programme is now finished. The full release can be found on the [Control4 page](Control4).
+The Control4 beta programme is now finished.
+
+The full release can be found on the [Control4 page](Control4).
 
 <!--If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
 
