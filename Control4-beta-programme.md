@@ -1,4 +1,4 @@
-The Control4 beta programme is now finished.
+The Control4 beta programme is now closed.
 
 The full release can be found on the [Control4 page](Control4).
 
