@@ -1,3 +1,3 @@
 ## Getting started
 
-The Crestron module is not yet available.
+The Crestron module is still in beta.
