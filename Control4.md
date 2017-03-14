@@ -8,7 +8,7 @@ The Control4 module provides the following features,
 * Support for AV installations, such as Kaleidescape, through volume and source switching modules
 * Support for Control4 zone grouping
 * OS 2.8 compatible
-* Installable as part of Kazoo Server (4.7 or later) on any Mac or Windows server
+* Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
 
 ## Getting started
 
