@@ -11,7 +11,7 @@ The Crestron module provides the following features,
 * Smart Graphics GUI, in landscape orientation, with Linn Kazoo look and feel, but also re-skinable in an installer specific Look & Feel.
 * Support for resolution of TMPC-4SMD
 * Available for Crestron 3-series processors and Core 3 GUIs
-* Installable as part of Kazoo Server on any Mac or Windows server
+* Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
 
 ## Getting started
 
