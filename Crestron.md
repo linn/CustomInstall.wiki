@@ -25,4 +25,4 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 ## Downloads
 
-6/3/17 [Driver and Install Guide v4.1.3] (https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_3.zip)
+6/3/17 [Driver and Install Guide v4.1.3](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_3.zip)
