@@ -31,4 +31,6 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 24/03/17 [Smart Media Driver and Install Guide v4.1.6](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_6_Smart_Media.zip)
 
+15/05/17 [Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_8_r15470.zip)
+
 15/05/17 [Smart Media Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_8_Smart_Mediar15470.zip)
