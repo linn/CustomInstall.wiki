@@ -26,5 +26,6 @@ If you have any questions about the installation, configuration and usage of the
 
 ## Usage Specification:
 These modules are designed to operation a single Linn DS/DSM in each room, they are not designed to share the Linn DS/DSM audio via an Audio Matrix.
+
 Linn Kazoo Server with "Gateway" enabled must be used to integrate these modules.
 
