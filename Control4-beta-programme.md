@@ -1,8 +1,8 @@
-The Control4 beta programme is now closed.
+<!--The Control4 beta programme is now closed. -->
 
 The full release can be found on the [Control4 page](Control4).
 
-<!--If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
+If you haven't done so already please familiarise yourself with how to be a good [beta tester](Beta-programme)
 
 ## Overview
 
@@ -30,9 +30,9 @@ As raised issues are resolved additional beta links will be added.
 
 ## Downloads
 
-14/11/16 [Driver and Install Guide v006_14220](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v006_14220.zip)
+12/10/17 [Driver and Install Guide v023_16643](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v023_16643.zip)
 
-15/11/16 Kazoo Server v4.7.1091: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_osx.dmg)
+<!-- 15/11/16 Kazoo Server v4.7.1091: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_osx.dmg)
 
 21/11/16 [Driver and Install Guide v007_14247](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v007_14247.zip)
 
@@ -50,4 +50,4 @@ As raised issues are resolved additional beta links will be added.
 
 23/12/16 Kazoo Server v4.7.1130: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1130_qnap-arm-x41.qpkg)
 
-9/1/17 Kazoo Server v4.7.1145: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x41.qpkg)-->
+9/1/17 Kazoo Server v4.7.1145: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1145_qnap-arm-x41.qpkg) -->
