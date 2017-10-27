@@ -32,7 +32,7 @@ As raised issues are resolved additional beta links will be added.
 
 ## Downloads
 
-27/10/17 [Driver and Install Guide v025.16821](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_025.16821.zip)
+27/10/17 [Driver and Install Guide v025.16821](https://github.com/linn/CustomInstall/raw/master/Control4/LinnDS_Control4_v025.16821.zip)
 
 <!-- 15/11/16 Kazoo Server v4.7.1091: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1091_osx.dmg)
 
