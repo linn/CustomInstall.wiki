@@ -24,16 +24,16 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 ## Downloads
 
-06/03/17 [Driver and Install Guide v4.1.3](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_3.zip)
+06/03/17 [Driver and Install Guide v4.1.3](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_3.zip)
 
-24/03/17 [Driver and Install Guide v4.1.5](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_5.zip)
+24/03/17 [Driver and Install Guide v4.1.5](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_5.zip)
 
-24/03/17 [Smart Media Driver and Install Guide v4.1.6](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_6_Smart_Media.zip)
+24/03/17 [Smart Media Driver and Install Guide v4.1.6](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_6_Smart_Media.zip)
 
-15/05/17 [Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_8_r15470.zip)
+15/05/17 [Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_8_r15470.zip)
 
-15/05/17 [Smart Media Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_8_Smart_Mediar15470.zip)
+15/05/17 [Smart Media Driver and Install Guide v4.1.8](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_8_Smart_Mediar15470.zip)
 
-29/08/17 [Driver and Install Guide v4.1.11](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_11_r15964.zip)
+29/08/17 [Driver and Install Guide v4.1.11](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_11_r15964.zip)
 
-29/08/17 [Smart Media Driver and Install Guide v4.1.11](https://github.com/linn/CustomInstall/blob/master/Crestron/Linn_DS_Crestron_V4_1_11_Smart_Media_r15964.zip)
+29/08/17 [Smart Media Driver and Install Guide v4.1.11](https://github.com/linn/CustomInstall/blob/master/Crestron/Release/Linn_DS_Crestron_V4_1_11_Smart_Media_r15964.zip)
