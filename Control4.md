@@ -21,6 +21,11 @@ The Control4 modules can be downloaded using the links below.
 Kazoo Server with support for custom install systems, v4.7 or greater, can be obtained from the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
 
 ## Downloads
+
+Our Control4 driver is going through final verification and will be available soon.
+
+In the meantime you can try out our [latest beta release](https://github.com/linn/CustomInstall/wiki/Control4-beta-programme).
+
 <!--
 02/12/16 [Driver and Install Guide v009_14390](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v009_14390.zip)
 
