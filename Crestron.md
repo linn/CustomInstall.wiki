@@ -6,8 +6,7 @@ The Crestron module provides the following features,
 * Seamless integration between Crestron and Linn (OpenHome) allowing the use of a Crestron UI, Linn Kazoo, BubbleDS, or other OpenHome control points.
 * Support for AV installations, such as Kaleidescape, through volume and source switching modules
 * Support for cloud and local music through modules for browsing and searching Tidal, Qobuz, TuneIn, Kazoo Server and Minim Server
-* Multi-room audio; support for both dynamic and static grouping of rooms
-* Smart Graphics GUI, in landscape orientation, with Linn Kazoo look and feel, but also re-skinable in an installer specific Look & Feel.
+* Multi-room audio; support for dynamic grouping of rooms
 * Support for resolution of TMPC-4SMD
 * Available for Crestron 3-series processors and Core 3 GUIs
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
