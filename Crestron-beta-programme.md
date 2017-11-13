@@ -34,9 +34,9 @@ As raised issues are resolved additional beta links will be added.
 
 ## Downloads
 
-27/10/17 [Driver and Install Guide v1.17_r16766](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_17_r16766.zip)
+27/10/17 [Driver and Install Guide v4.1.19](https://github.com/linn/CustomInstall/raw/master/Crestron/Release/Linn_DS_Crestron_V4_1_19_r16939.zip)
 
-27/10/17 [Smart Media Driver and Install Guide v1.17_r16766](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_17_Smart_Media_r16766.zip)
+27/10/17 [Smart Media Driver and Install Guide v4.1.19](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_19_Smart%20Graphics_r16939.zip)
 
 27/10/17 Kazoo Server v4.7.1295: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x41.qpkg)
 
