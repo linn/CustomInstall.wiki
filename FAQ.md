@@ -4,6 +4,6 @@ The development requirements of custom install means that the Crestron and Contr
 
 **Do the Crestron and Control4 drivers support proxy pre-amps**?
 
-The system has been designed to handle DS setups with proxy pre-amps in an identical manner to DSMs, so there is no technical reason for the drivers not being able to support DS setups with proxy pre-amps.
+The system has been designed to handle DS setups with proxy pre-amps in an identical manner to DSMs.
 
 However, we have not explicitly tested this scenario, given that only a small number of these systems exist in the world, so if you come across any issues please let us know.
