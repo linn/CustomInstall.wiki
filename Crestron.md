@@ -10,7 +10,7 @@ The Crestron module provides the following features,
 * Support for resolution of TMPC-4SMD
 * Available for Crestron 3-series processors and Core 3 GUIs
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
-* Tested with a 10 DS and 4 controller setup from a single Crestron 3-series processor; Please get in touch if your install exceeds this
+* Tested with a 10 DS and 4 controller setup (from a single Crestron 3-series processor); If your install is larger, please get in touch
 
 ## Getting started
 
