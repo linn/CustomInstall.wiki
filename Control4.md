@@ -9,7 +9,7 @@ The Control4 module provides the following features,
 * Support for Control4 zone grouping
 * OS 2.8 compatible
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
-* Tested with a 10 DS and 5 controller setup (from a single CP3 processor); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
+* Tested with a 10 DS and 5 controller setup (from a single EA Controller); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
 
 ## Getting started
 
