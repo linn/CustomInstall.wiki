@@ -36,3 +36,9 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
 
 25/08/17 [Driver and Install Guide v015_16191](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v015_16191.zip)
 -->
+
+## Notes on usage
+* On a first run or a reboot of the EA1/3/5 the status of the rooms may not be shown on the C4 control panels. Each rooms status on the C4 will available after either putting that room into, then out of Sleep, (Standby) mode (via front panel, Kazoo, Kinksy etc). After this first Sleep/Wake or C4 control the room status will always be visible no matter who/what has controlled it.
+* It has been noted that some response to Media server/Tidal/Qobuz/Radio may be slow. This is probably the Linn Kazoo Server running slow.
+: If you are running Linn Kazoo Server on a QNAP check how much RAM is installed. Since the 64bit QTS upgrade on QNAP this reduces the amount of free RAM available and can slow down the operation of Kazoo Server. We would recommend that you have a minimum of 4GB memory on a QNAP running x86-64bit QTS
+: On Windows and Mac PC's running Kazoo server make sure that these are disabled from going to sleep or low-power mode.
