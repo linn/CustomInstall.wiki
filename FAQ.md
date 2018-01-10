@@ -8,7 +8,8 @@ The system has been designed to handle DS setups with proxy pre-amps in an ident
 
 However, we have not explicitly tested this scenario, given that only a small number of these systems exist in the world, so if you come across any issues please let us know.
 
-**Which QNAP NAS do I use for the Kazoo Server***?
+**Which QNAP NAS do I use for the Kazoo Server**?
+
 We would recommend one using an x86 processor. This will give a faster response to your enquiries and listing if media from the various devices. 
 
 This will work with QNAP's with ARM processors but have reports of slow responses on the Control4/Crestron screens
