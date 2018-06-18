@@ -14,7 +14,7 @@ The Crestron module provides the following features,
 
 ## Getting started
 
-The Crestron solution requires some Crestron modules as well as an updated **Kazoo Server (v4.7 or later)**.
+The Crestron solution requires some Crestron modules as well as an updated **Kazoo Server (v4.7 or later)**. Kazoo Server acts as the interface between the Crestron module and the Linn DS as is a basic requirement for operation.
 
 The Crestron modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
