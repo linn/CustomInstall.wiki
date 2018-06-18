@@ -12,5 +12,5 @@ However, we have not explicitly tested this scenario, given that only a small nu
 
 We would recommend one using an x86 processor. This will give a faster response to your enquiries and listing if media from the various devices. 
 
-This will work with QNAP's with ARM processors but have reports of slow responses on the Control4/Crestron screens
+This will work with QNAP's with ARM processors but have reports of slow responses on the Control4/Crestron screens. We would suggest using an x86 QNAP with a minimum of 4G RAM.
 
