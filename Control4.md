@@ -10,6 +10,9 @@ The Control4 module provides the following features,
 * OS 2.8 compatible
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
 * Tested with a 10 DS and 5 controller setup (from a single EA Controller); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
+* V127 has added support:
+    1. External audio switches such as TRIAD
+    2. Source only use for use with other Pre-amplifiers
 
 ## Getting started
 
@@ -44,3 +47,4 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
 * It has been noted that some response to Media server/Tidal/Qobuz/Radio may be slow. This is probably the Linn Kazoo Server running slow.
 : If you are running Linn Kazoo Server on a QNAP check how much RAM is installed. Since the 64bit QTS upgrade on QNAP this reduces the amount of free RAM available and can slow down the operation of Kazoo Server. We would recommend that you have a minimum of 4GB memory on a QNAP running x86-64bit QTS
 : On Windows and Mac PC's running Kazoo server make sure that these are disabled from going to sleep or low-power mode.
+* If upgrading from V29 > V127 note that the connection between The Connections "Player In (Local)" will probably to be broken from the Linn Network. This  break in the "Player In (local)" to "Player Out (local)" stops sharing Qobuz, Tidal etc. Remake these connections on each /Linn DS and this will fix the issue
