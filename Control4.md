@@ -10,7 +10,7 @@ The Control4 module provides the following features,
 * OS 2.8 compatible
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
 * Tested with a 10 DS and 5 controller setup (from a single EA Controller); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
-* V127 has added support:
+* V128 has added support:
     1. External audio switches such as TRIAD
     2. Source only use for use with other Pre-amplifiers
 
@@ -28,7 +28,7 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 21/11/17 [Driver and Install Guide v029_17049](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v029.17049.zip)
 
-09/11/18 [Driver and Install Guide v127](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v127.zip)
+30/11/18 [Driver and Install Guide v128](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v128.zip)
 
 <!--
 Our Control4 driver is going through final verification and will be available soon.
