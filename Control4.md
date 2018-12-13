@@ -48,5 +48,6 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
 : If you are running Linn Kazoo Server on a QNAP check how much RAM is installed. Since the 64bit QTS upgrade on QNAP this reduces the amount of free RAM available and can slow down the operation of Kazoo Server. We would recommend that you have a minimum of 4GB memory on a QNAP running x86-64bit QTS
 : On Windows and Mac PC's running Kazoo server make sure that these are disabled from going to sleep or low-power mode.
 * If upgrading from V29 > V128 note that COntrol4 will report "DS Network -> Linn Network: Protocol's proxt binding ID 5018 is not bound", This will cause:
+   * Delete the "Linn Network" and add the V128 "Linn Network" into your system.
    * The connection between The Connections "Player In (Local)" will probably to be broken from the Linn Network. This  break in the "Player In (local)" to "Player Out (local)" stops sharing Qobuz, Tidal etc. Remake these connections on each /Linn DS and this will fix the issue
   * Audio End-Points also appear to get erased so double check these are still available after upgrade.
