@@ -44,7 +44,7 @@ As raised issues are resolved additional beta links will be added.
 
 26/03/18 [Smart Media Driver and Install Guide v4.1.37](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_37_Smart_Media_r17514.zip)
 
-18/09/19 [Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66.zip)
+18/11/19 [Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66.zip)
 
-18/09/19 [Smart Media Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66_Smart_Media.zip)
+18/11/19 [Smart Media Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66_Smart_Media.zip)
 
