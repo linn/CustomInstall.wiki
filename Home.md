@@ -20,6 +20,8 @@ If you have any questions about the installation, configuration and usage of the
 
 ## Getting started
 
+#### [Getting started with [Linn Kustom DSM](Linn-Kustom-DSM)
+
 #### [Getting started with Control4](Control4)
 
 #### [Getting started with Crestron](Crestron)
