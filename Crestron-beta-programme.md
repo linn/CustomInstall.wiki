@@ -19,10 +19,12 @@ The Crestron module provides the following features,
 * Support for resolution of TMPC-4SMD
 * Available for Crestron 3-series processors and Core 3 GUIs
 * Installable as part of Kazoo Server on any Mac or Windows server
+* Support for Kustom DSM has been added in v4.1.66 of the driver.  Kustom output zones appear prepended with an (s) in the multiroom view and are not available for ungrouping.  Kustom zones should be set up in advance using Linn Konfig (>=4.37.135).
+
 
 ## Getting started
 
-The Crestron solution requires some Crestron modules as well as an updated Kazoo Server (v4.7 or later).
+The Crestron solution requires some Crestron modules as well as an updated Kazoo Server (v4.9.35 or later).
 
 The Crestron modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
@@ -41,4 +43,8 @@ As raised issues are resolved additional beta links will be added.
 26/01/18 [Smart Media Driver and Install Guide v4.1.28](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_28_Smart_Media_r17514.zip)
 
 26/03/18 [Smart Media Driver and Install Guide v4.1.37](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_37_Smart_Media_r17514.zip)
+
+18/09/19 [Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66.zip)
+
+18/09/19 [Smart Media Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66_Smart_Media.zip)
 
