@@ -17,10 +17,11 @@ The Control4 module provides the following features,
 * Support for Control4 zone grouping
 * OS 2.8 compatible
 * Installable as part of Kazoo Server on any Mac or Windows server
+* v144 adds support for Kustom DSM.
 
 ## Getting started
 
-The Control4 solution requires some Control4 modules as well as an updated Kazoo Server (v4.7 or later).
+The Control4 solution requires some Control4 modules as well as an updated Kazoo Server (v4.9.35 or later).
 
 The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
@@ -30,8 +31,10 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 As raised issues are resolved additional beta links will be added.
 
+
+
 ## Downloads
 
 27/10/17 [Driver and Install Guide v028.17033](https://github.com/linn/CustomInstall/raw/master/Control4/Beta/LinnDS_Control4_v028.17033.zip)
 
-27/10/17 Kazoo Server v4.7.1295: [win](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_win.exe), [mac](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_osx.dmg), [qnap x86](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-x86.qpkg), [qnap arm-x19](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x19.qpkg), [qnap arm-x41](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x31.qpkg), [qnap arm-x31](http://oss.linn.co.uk/Releases/KazooServer/Davaar/KazooServer_4.7.1295_qnap-arm-x41.qpkg)
+27/10/17 Kazoo Server v4.9.35: [win](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_win.exe), [mac](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_osx.dmg), [qnap x86](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-x86.qpkg), [qnap arm-x19](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x19.qpkg), [qnap arm-x41](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x31.qpkg), [qnap arm-x31](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x41.qpkg)
