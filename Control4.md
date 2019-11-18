@@ -13,7 +13,6 @@ The Control4 module provides the following features,
 * V128 has added support:
     1. External audio switches such as TRIAD
     2. Source only use for use with other Pre-amplifiers
-* v144 adds support for Kustom DSM.
 
 ## Getting started
 
