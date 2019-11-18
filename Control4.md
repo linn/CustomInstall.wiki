@@ -13,10 +13,11 @@ The Control4 module provides the following features,
 * V128 has added support:
     1. External audio switches such as TRIAD
     2. Source only use for use with other Pre-amplifiers
+* v144 adds support for Kustom DSM.
 
 ## Getting started
 
-The Control4 solution requires two Control4 modules as well as an updated **Kazoo Server (v4.7 or later)**. Kazoo Server acts as the interface between the Control4 module and the Linn DS as is a basic requirement for operation.
+The Control4 solution requires two Control4 modules as well as an updated **Kazoo Server (v4.9.35 or later)**. Kazoo Server acts as the interface between the Control4 module and the Linn DS as is a basic requirement for operation.
 
 The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
@@ -51,3 +52,4 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
   * The connection between The Connections "Player In (Local)" will probably to be broken from the Linn Network. This  break in the "Player In (local)" to "Player Out (local)" stops sharing Qobuz, Tidal etc. 
   * The new sources within the Linn Network will be mismatched and select the wrong Linn Network playback source.
   * The connections to the Linn DS will be mismatched and connected to the wrong sockets.
+* If upgrading to v144, we would also suggest deleting the existing drivers.
