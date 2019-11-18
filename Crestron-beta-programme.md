@@ -48,8 +48,7 @@ As raised issues are resolved additional beta links will be added.
 
 18/11/19 [Smart Media Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Beta/Linn_DS_Crestron_V4_1_66_Smart_Media.zip)
 
-18/11/19 [Linn Konfig (Win)](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_win.exe)
-
-18/11/19 [Linn Konfig (Mac)](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_osx.pkg)
+18/11/19 Linn Konfig [win](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_win.exe)
+, [mac](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_osx.pkg)
 
 18/11/19 Kazoo Server v4.9.35: [win](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_win.exe), [mac](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_osx.dmg), [qnap x86](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-x86.qpkg), [qnap arm-x19](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x19.qpkg), [qnap arm-x41](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x31.qpkg), [qnap arm-x31](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x41.qpkg)
