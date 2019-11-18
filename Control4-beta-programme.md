@@ -35,6 +35,6 @@ As raised issues are resolved additional beta links will be added.
 
 ## Downloads
 
-27/10/17 [Driver and Install Guide v028.17033](https://github.com/linn/CustomInstall/raw/master/Control4/Beta/LinnDS_Control4_v028.17033.zip)
+18/11/19 [Driver and Install Guide v144](https://github.com/linn/CustomInstall/raw/master/Control4/Beta/LinnDS_Control4_v144.zip)
 
-27/10/17 Kazoo Server v4.9.35: [win](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_win.exe), [mac](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_osx.dmg), [qnap x86](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-x86.qpkg), [qnap arm-x19](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x19.qpkg), [qnap arm-x41](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x31.qpkg), [qnap arm-x31](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x41.qpkg)
+18/11/19 Kazoo Server v4.9.35: [win](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_win.exe), [mac](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_osx.dmg), [qnap x86](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-x86.qpkg), [qnap arm-x19](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x19.qpkg), [qnap arm-x41](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x31.qpkg), [qnap arm-x31](https://cloud.linn.co.uk/applications/kazooserver/releases/Davaar/KazooServer_4.9.35_qnap-arm-x41.qpkg)
