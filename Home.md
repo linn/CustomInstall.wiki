@@ -4,7 +4,7 @@ If you want to participate in the beta programme, please read our [beta program]
 
 ## Raising issues
 
-All issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new).
+Issues found with the installation, configuration and usage of the Control4 or Crestron modules should be raised through an [issue](https://github.com/linn/CustomInstall/issues/new) or reported directly to Linn Service (service@linn.co.uk).
 
 Before you raise an issue, please check the current [list](https://github.com/linn/CustomInstall/issues) to see if your issue has already been raised. If it has, add a comment to the existing issue instead of opening a new one.
 
