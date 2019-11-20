@@ -17,7 +17,7 @@ The Control4 module provides the following features,
 * Support for Control4 zone grouping
 * OS 2.8 compatible
 * Installable as part of Kazoo Server on any Mac or Windows server
-* v144 adds support for Kustom DSM.
+* v144 adds support for Kustom DSM and OS 3.0.
 
 ## Getting started
 
@@ -27,7 +27,7 @@ The Control4 modules and installation guide are included as a single zipped file
 
 The Control4 modules can be downloaded using the links below.
 
-Kazoo Server with support for custom install systems, v4.7 or greater, can be obtained from the links below or by updating an existing Kazoo Server installation (after turning on "Participate in beta program" in settings).
+Kazoo Server with support for custom install systems, v4.9.35 or greater, can be obtained from the links below or by updating an existing Kazoo Server installation (after turning on "Participate in beta program" in settings).
 
 As raised issues are resolved additional beta links will be added.
 
