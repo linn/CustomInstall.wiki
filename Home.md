@@ -1,4 +1,4 @@
-Thank-you for registering for Linn's custom install programme.
+Thank-you for registering for Linn's Priority Testing programme.
 
 If you want to participate in the beta programme, please read our [beta program](Beta-programme) documentation.
 
