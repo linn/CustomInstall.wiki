@@ -30,7 +30,7 @@ The Crestron modules and installation guide are included as a single zipped file
 
 The Crestron modules can be downloaded using the links below.
 
-Kazoo Server with support for custom install systems, v4.7 or greater, can be obtained from the links below or by updating an existing Kazoo Server installation (after turning on "Participate in beta program" in settings).
+Kazoo Server with support for custom install systems, v4.9.35 or greater, can be obtained from the links below or by updating an existing Kazoo Server installation (after turning on "Participate in beta program" in settings).
 
 As raised issues are resolved additional beta links will be added.
 
