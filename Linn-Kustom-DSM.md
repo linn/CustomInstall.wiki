@@ -1,5 +1,10 @@
 # Linn Kustom DSM
 
+Thank you for your testing feedback so far. We have incorporated updates from these insights into our latest software release (Beta) 4.74.332 as part of our ongoing testing process. 
+
+To continue testing we request that you please update your software on Konfig to the latest version and let us know how you are getting on with it.
+
+
 ![Kustom-4x8](https://user-images.githubusercontent.com/954514/69067324-c80dda80-0a1a-11ea-9857-8901421c268f.jpg)
 
 ## What is it?
