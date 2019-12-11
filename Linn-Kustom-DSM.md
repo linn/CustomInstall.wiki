@@ -1,6 +1,6 @@
 # Linn Kustom DSM
 
-We will be pushing out candidate release software today for internal testing, you will see an update appear in Kofig but we ask that you do not  yet update to this software for testing. Please ensure you have version 4.74.330 installed for testing purposes. 
+**We will be pushing out candidate release software today for internal testing, you will see an update appear in Konfig but we ask that you do not  yet update to this software for testing. Please ensure you have version 4.74.330 installed for testing purposes. **
 
 ![Kustom-4x8](https://user-images.githubusercontent.com/954514/69067324-c80dda80-0a1a-11ea-9857-8901421c268f.jpg)
 
