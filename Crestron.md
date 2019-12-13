@@ -20,7 +20,7 @@ The Crestron modules and installation guide are included as a single zipped file
 
 The Crestron modules can be downloaded using the links below.
 
-Kazoo Server with support for custom install systems, v4.7 or greater, can be obtained from the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
+Kazoo Server with support for custom install systems, v4.9.35 or greater, can be obtained from the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
 
 ## Downloads
 
