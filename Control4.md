@@ -13,6 +13,9 @@ The Control4 module provides the following features,
 * V128 has added support:
     1. External audio switches such as TRIAD
     2. Source only use for use with other Pre-amplifiers
+* V145 has added support:
+    1. Control4 OS 3.1
+    2. Kustom DSM
 
 ## Getting started
 
@@ -29,6 +32,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 21/11/17 [Driver and Install Guide v029_17049](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v029.17049.zip)
 
 30/11/18 [Driver and Install Guide v128](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v128.zip)
+
+13/12/19 [Driver and Install Guide v145](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v145.zip)
 
 <!--
 Our Control4 driver is going through final verification and will be available soon.
@@ -51,4 +56,4 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
   * The connection between The Connections "Player In (Local)" will probably to be broken from the Linn Network. This  break in the "Player In (local)" to "Player Out (local)" stops sharing Qobuz, Tidal etc. 
   * The new sources within the Linn Network will be mismatched and select the wrong Linn Network playback source.
   * The connections to the Linn DS will be mismatched and connected to the wrong sockets.
-* If upgrading to v144, we would also suggest deleting the existing drivers.
+* If upgrading to v145, we would also suggest deleting the existing drivers.
