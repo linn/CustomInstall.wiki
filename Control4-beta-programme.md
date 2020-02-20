@@ -35,7 +35,7 @@ As raised issues are resolved additional beta links will be added.
 
 ## Downloads
 
-18/11/19 [Driver and Install Guide v144](https://github.com/linn/CustomInstall/raw/master/Control4/Beta/LinnDS_Control4_v144.zip)
+18/11/19 [Driver and Install Guide v147](https://github.com/linn/CustomInstall/raw/master/Control4/Beta/LinnDS_Control4_v147.zip)
 
 18/11/19 Linn Konfig [win](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_win.exe)
 , [mac](https://cloud.linn.co.uk/applications/konfig/releases/Davaar/konfig_latest_osx.pkg)
