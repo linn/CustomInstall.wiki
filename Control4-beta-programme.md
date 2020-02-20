@@ -18,6 +18,7 @@ The Control4 module provides the following features,
 * OS 2.8 compatible
 * Installable as part of Kazoo Server on any Mac or Windows server
 * v144 adds support for Kustom DSM and OS 3.0.
+* v147 contains fixes for instability when DSMs are not available on the network and issues around Songcasting external sources.
 
 ## Getting started
 
