@@ -16,6 +16,8 @@ The Control4 module provides the following features,
 * V145 has added support:
     1. Control4 OS 3.1
     2. Kustom DSM
+* V154 has added support:
+    1. Linn PINS
 
 ## Getting started
 
@@ -34,6 +36,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 30/11/18 [Driver and Install Guide v128](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v128.zip)
 
 13/12/19 [Driver and Install Guide v145](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v145.zip)
+
+30/07/20 [Driver and install Guide V154](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v154.zip)
 
 <!--
 Our Control4 driver is going through final verification and will be available soon.
