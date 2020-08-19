@@ -16,12 +16,14 @@ The Crestron module provides the following features,
 ## Getting started
 
 The Crestron solution requires some Crestron modules as well as an updated **Kazoo Server (v4.9.35 or later)**. Kazoo Server acts as the interface between the Crestron module and the Linn DS as is a basic requirement for operation.
+PIN functionailty require Driver V4.1.68 and Kazoo Server v4.10.11 or later to be used
 
 The Crestron modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
 The Crestron modules can be downloaded using the links below.
 
 Kazoo Server with support for custom install systems, v4.9.35 or greater, can be obtained from the [Linn website](http://www.linn.co.uk/software#kazooserver) or by updating an existing Kazoo Server installation.
+This is also available from the QNAP Store
 
 ## Downloads
 
@@ -34,3 +36,5 @@ Kazoo Server with support for custom install systems, v4.9.35 or greater, can be
 26/03/18 [Driver and Install Guide v4.1.36](https://github.com/linn/CustomInstall/raw/master/Crestron/Release/Linn_DS_Crestron_V4_1_36_r17514.zip)
 
 13/12/19 [Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Release/Linn_DS_Crestron_V4_1_66.zip)
+
+10/08/20 [Beta Driver and Install Guide v4.1.68](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_68.zip)
