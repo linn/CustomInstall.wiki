@@ -9,7 +9,7 @@ The Crestron module provides the following features,
 * Multi-room audio; support for dynamic grouping of rooms
 * Support for resolution of TMPC-4SMD
 * Available for Crestron 3-series processors and Core 3 GUIs
-* Installable as part of Kazoo Server (4.9.35 or later) on any Mac, Windows or QNAP server 
+* Installable as part of Kazoo Server (4.9.35 or later) on any Mac, Windows or QNAP server <br>
 ** Note: PIN functionality requires Kazoo Server 4.10.11 or later installed)
 * Tested with a 10 DS and 4 controller setup (from a single Crestron 3-series processor); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
 
