@@ -37,4 +37,4 @@ This is also available from the QNAP Store
 
 13/12/19 [Driver and Install Guide v4.1.66](https://github.com/linn/CustomInstall/raw/master/Crestron/Release/Linn_DS_Crestron_V4_1_66.zip)
 
-10/08/20 [Beta Driver and Install Guide v4.1.68](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_68.zip)
+10/08/20 [Beta Driver and Install Guide v4.1.68 (Only works up to Database 200)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_68.zip)
