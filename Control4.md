@@ -64,4 +64,4 @@ In the meantime you can try out our [latest beta release](https://github.com/lin
   * The connection between The Connections "Player In (Local)" will probably to be broken from the Linn Network. This  break in the "Player In (local)" to "Player Out (local)" stops sharing Qobuz, Tidal etc. 
   * The new sources within the Linn Network will be mismatched and select the wrong Linn Network playback source.
   * The connections to the Linn DS will be mismatched and connected to the wrong sockets.
-* If upgrading to ***v145*** or to ***V154***, we would also suggest deleting the existing drivers.
+* If upgrading to ***v145***, ***V154*** or ***v155***, we would also suggest deleting the existing drivers.
