@@ -7,7 +7,7 @@ The Control4 module provides the following features,
 * Support for cloud and local music through Control4 virtual sources for browsing and searching Tidal, Qobuz, TuneIn, Kazoo Server and Minim Server
 * Support for AV installations, such as Kaleidescape, through volume and source switching modules
 * Support for Control4 zone grouping
-* OS 2.8 compatible
+* OS 3.2 compatible
 * Installable as part of Kazoo Server (4.7 or later) on any Mac, Windows or QNAP server
 * Tested with a 10 DS and 5 controller setup (from a single EA Controller); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
 * V128 has added support:
@@ -18,6 +18,8 @@ The Control4 module provides the following features,
     2. Kustom DSM
 * V154 has added support:
     1. Linn PINS
+* V155 has added support;
+    1. Control4 OS 3.20
 
 ## Getting started
 
@@ -40,6 +42,7 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 30/07/20 [Driver and install Guide V154](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v154.zip)
 
+23/10/20 [Driver and install Guide V155](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v155.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
