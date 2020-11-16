@@ -20,6 +20,8 @@ The Control4 module provides the following features,
     1. Linn PINS
 * V156 has added support;
     1. Control4 OS 3.20
+* V157 has added support:
+    1. Now breaks Songcast/Grouping on Room Standby
 
 ## Getting started
 
@@ -43,6 +45,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 30/07/20 [Driver and install Guide V154](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v154.zip)
 
 27/10/20 [Driver and install Guide V156](https://github.com/linn/CustomInstall/raw/master/Control4/Release/LinnDS_Control4_v156.zip)
+
+16/11/20 [Driver and install Guide V157](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v157.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
