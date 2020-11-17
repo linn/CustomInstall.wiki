@@ -21,7 +21,7 @@ The Control4 module provides the following features,
 * V156 has added support;
     1. Control4 OS 3.20
 * V157 has added support:
-    1. Now breaks Songcast/Grouping on Room Standby
+    1. Now unlinks Songcast/Grouping on Room Standby
 
 ## Getting started
 
