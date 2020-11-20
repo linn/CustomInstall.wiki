@@ -40,3 +40,5 @@ This is also available from the QNAP Store
 10/08/20 [Driver and Install Guide v4.1.68 (Only works up to Database 200)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_68.zip)
 
 17/11/20 [Driver and Install Guide v4.1.69 (for Crestron Database 200+)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_69.zip)
+
+20/11/20 [SmartMedia Graphics Driver and Install Guide v4.1.69 (for Crestron Database 200+)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Crestron_LinnDS_4.1.69_SmartMedia.zip)
