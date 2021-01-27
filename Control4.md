@@ -24,6 +24,7 @@ The Control4 module provides the following features,
     1. Now unlinks Songcast/Grouping on Room Standby
 * V158 has added support
     1. Added testing
+* V160 has better upgradability from earlier module versions.
 
 ## Getting started
 
@@ -51,6 +52,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 16/11/20 [Driver and install Guide V157](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v157.zip)
 
 06/01/21 [Driver and Install Guide V158](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v158.zip)
+
+25/Jan.21 [Driver and Install Guide V160](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v160.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
