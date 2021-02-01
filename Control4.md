@@ -25,6 +25,9 @@ The Control4 module provides the following features,
 * V158 has added support
     1. Added testing
 * V160 has better upgradability from earlier module versions.
+    1. Added REFRESH button
+* V161 has added Images
+    1. Added PIN and Source images
 
 ## Getting started
 
@@ -53,7 +56,9 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 06/01/21 [Driver and Install Guide V158](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v158.zip)
 
-25/Jan.21 [Driver and Install Guide V160](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v160.zip)
+25/Jan/21 [Driver and Install Guide V160](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v160.zip)
+
+29/Jan/21 [Driver and Install Guide V161](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v161.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
