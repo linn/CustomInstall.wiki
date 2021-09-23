@@ -8,7 +8,7 @@ The Crestron module provides the following features,
 * Support for cloud and local music through modules for browsing and searching Tidal, Qobuz, TuneIn, Kazoo Server and Minim Server
 * Multi-room audio; support for dynamic grouping of rooms
 * Support for resolution of TMPC-4SMD
-* Available for Crestron 3-series processors and Core 3 GUIs
+* Available for Crestron 3-series ^ 4-Series processors and Core 3 GUIs
 * Installable as part of Kazoo Server (4.9.35 or later) on any Mac, Windows or QNAP server <br>
 ** Note: PIN functionality requires Kazoo Server 4.10.11 or later installed)
 * Tested with a 10 DS and 4 controller setup (from a single Crestron 3-series processor); If your install is larger, please [get in touch](https://github.com/linn/CustomInstall/wiki/Support) for more information
@@ -42,3 +42,5 @@ This is also available from the QNAP Store
 17/11/20 [Driver and Install Guide v4.1.69 (for Crestron Database 200+)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Linn_DS_Standard_V4_1_69.zip)
 
 20/11/20 [SmartMedia Graphics Driver and Install Guide v4.1.69 (for Crestron Database 200+)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Crestron_LinnDS_4.1.69_SmartMedia.zip)
+
+23/09/21 [SmartMedia Graphics Driver and Install Guide v4.1.7 (for Crestron 3-Series & 54-Series+)](https://github.com/linn/CustomInstall/blob/master/Crestron/Beta/Crestron_LinnDS_4.1.69_SmartMedia.zip)
