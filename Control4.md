@@ -36,7 +36,7 @@ The Control4 module provides the following features,
 ## Getting started
 
 The Control4 solution requires two Control4 modules as well as an updated **Kazoo Server (v4.9.35 or later)**. Kazoo Server acts as the interface between the Control4 module and the Linn DS as is a basic requirement for operation.
-PIN functionailty require Driver V4.1.68 and ***Kazoo Server (v4.10.11 or later)*** to be used
+PIN functionailty require Driver V161 and ***Kazoo Server (v4.10.11 or later)*** to be used
 
 The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
