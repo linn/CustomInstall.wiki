@@ -66,9 +66,9 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 
 29/Jan/21 [Driver and Install Guide V161](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v161.zip)
 
-23/Sep/21 [Driver and Install Guide V165](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_165.zip)
+23/Sep/21 [Driver and Install Guide V165](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v165.zip)
 
-23/Dec/21 [Driver and Install Guide V167](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_167.zip)
+23/Dec/21 [Driver and Install Guide V167](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v167.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
