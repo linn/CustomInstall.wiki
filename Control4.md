@@ -34,6 +34,7 @@ The Control4 module provides the following features,
     3. Reporting Stream service status.
 * V167 has operational improvements 
     1. Updated operational libraries
+* V168 Streaming service browser improvements
 
 ## Getting started
 
@@ -69,6 +70,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 23/Sep/21 [Driver and Install Guide V165](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v165.zip)
 
 23/Dec/21 [Driver and Install Guide V167](https://github.com/linn/CustomInstall/blob/master/Control4/Beta/LinnDS_Control4_v167.zip)
+
+06/Oct/22 [Driver and Install Guide V168](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4__v168.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
