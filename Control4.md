@@ -37,6 +37,7 @@ The Control4 module provides the following features,
 * V168 Streaming service browser improvements
 * V174 has Gateway improvements
     1. Now supporting CI-Gateway
+* V179 Addig Airplay2 & Spotify Connect auto control
 
 ## Getting started
 
@@ -76,6 +77,8 @@ Kazoo Server with support for custom install systems, v4.7 or greater, can be ob
 06/Oct/22 [Driver and Install Guide V168](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4__v168.zip)
 
 15/Jan/24 [Driver and Install Guide V174](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_v174.zip)
+
+29/Jan/25 [Driver and Install Guide V179](https://github.com/linn/CustomInstall/blob/master/Control4/Release/LinnDS_Control4_V179%20.zip)
 <!--
 Our Control4 driver is going through final verification and will be available soon.
 
