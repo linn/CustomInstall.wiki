@@ -37,12 +37,18 @@ The Control4 module provides the following features,
 * V168 Streaming service browser improvements
 * V174 has Gateway improvements
     1. Now supporting CI-Gateway
-* V179 Addig Airplay2 & Spotify Connect auto control
+* V179 Adding Airplay2 & Spotify Connect auto control
+* V180 Added Airplay service
+    1. Added property to switch room off when an external streaming service (e.g. AirPlay, Spotify) is paused or stopped for a period of time
+* V181  Added more Play command and playlist control
+    1. Added shuffle and repeat commands and status variables
+    2. Added resume play command
+    3. Added play radio/playlist service commands
 
 ## Getting started
 
 The Control4 solution requires two Control4 modules as well as an updated **Kazoo Server (v4.9.35 or later)**. Kazoo Server acts as the interface between the Control4 module and the Linn DS as is a basic requirement for operation.
-PIN functionailty require Driver V161 and ***Kazoo Server (v4.10.11 or later)*** to be used
+PIN functionality require Driver V161 and ***Kazoo Server (v4.10.11 or later)*** to be used
 
 The Control4 modules and installation guide are included as a single zipped file and Kazoo Server is provided as an installer for Windows, Mac and QNAP.
 
